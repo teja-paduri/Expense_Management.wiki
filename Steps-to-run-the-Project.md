@@ -8,8 +8,9 @@
 
 ## To run Frontend
 
-* cd Frontend
-* npm install 
+* `cd Frontend`
+
+* `npm install` 
 
 The npm install command installs the required packages, dependencies and creates a react app.
 To run the app you can simply execute this command npm start then a local server that hosts the react app is started.
@@ -18,6 +19,7 @@ To run the app you can simply execute this command npm start then a local server
 
 To install cypress on your local environment refer installation page
 
-* cd Frontend
-* npx cypress open
+* `cd Frontend`
+
+* `npx cypress open`
 
